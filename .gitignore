@@ -1,0 +1,14 @@
+# Virtual environments
+demand_env/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac junk
+.DS_Store
+
+# Streamlit
+.streamlit/
